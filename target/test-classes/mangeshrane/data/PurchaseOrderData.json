@@ -1,0 +1,12 @@
+[
+{
+    "email" : "m.rane@testmail.com",
+    "password" : "Iamtester@2022",
+    "product" : "zara coat 3"
+},
+{
+    "email" : "dummy.test@testing.com",
+    "password" : "Test@1234",
+    "product" : "adidas original"
+}
+]
